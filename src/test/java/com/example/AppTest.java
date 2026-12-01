@@ -8,11 +8,11 @@ class AppTest {
 
     @Test
     void greetReturnsMessage() {
-        assertEquals("Hello, Dev!", App.greet("Dev"));
+        assertEquals("Hello, Duck!", App.greet("Duck"));
     }
 
     @Test
     void addAddsNumbers() {
-        assertEquals(5, App.add(2, 3));
+        assertEquals(8, App.add(2, 6));
     }
 }
